@@ -1,0 +1,22 @@
+{
+  "fizyczne": [
+    { "nazwa": "ból głowy",               "niepokojacy": false },
+    { "nazwa": "zawroty głowy",           "niepokojacy": true },
+    { "nazwa": "drżenie rąk",             "niepokojacy": true },
+    { "nazwa": "poty",                    "niepokojacy": true },
+    { "nazwa": "nadmierne pragnienie",    "niepokojacy": true },
+    { "nazwa": "częste oddawanie moczu",  "niepokojacy": true },
+    { "nazwa": "niewyraźne widzenie",     "niepokojacy": true },
+    { "nazwa": "zmęczenie",               "niepokojacy": false },
+    { "nazwa": "nudności",                "niepokojacy": false },
+    { "nazwa": "brak",                    "niepokojacy": false }
+  ],
+  "psychiczne": [
+    { "nazwa": "niepokój",                 "niepokojacy": false },
+    { "nazwa": "rozdrażnienie",            "niepokojacy": false },
+    { "nazwa": "obniżony nastrój",         "niepokojacy": false },
+    { "nazwa": "trudności z koncentracją", "niepokojacy": false },
+    { "nazwa": "senność",                  "niepokojacy": false },
+    { "nazwa": "brak",                     "niepokojacy": false }
+  ]
+}

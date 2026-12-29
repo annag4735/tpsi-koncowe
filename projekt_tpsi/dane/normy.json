@@ -1,0 +1,11 @@
+{
+  "glukoza":        { "jednostka": "mg/dL", "min": 10, "max": 600 },
+  "kalorie":        { "jednostka": "kcal",  "min": 0,  "max": 6000 },
+  "makroskladniki": { "jednostka": "g",     "min": 0,  "max": 1000 },
+  "woda":           { "jednostka": "l",     "min": 0,  "max": 6 },
+  "samopoczucie":   { "progAlertu": 3, "okresGodzin": 24 },
+  "statusGlukozy": {
+    "naCzczo":    { "normaOd": 70, "normaDo": 99 },
+    "poJedzeniu": { "normaDo": 139 }
+  }
+}

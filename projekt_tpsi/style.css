@@ -1,0 +1,391 @@
+body {
+    margin: 0;
+    background-color: #E9F1FC;
+    color: #09213E;
+   font-family:Arial, sans-serif;
+    font-size:16px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+}
+
+h1,h2,h3 {
+    margin-top:0;
+    margin-bottom: 0.5rem;
+}
+
+header {
+    background-color:#FFFFFF;
+    padding: 1.5rem;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    color: #09213E;
+    text-decoration: none;
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+nav{
+    background-color: #FFFFFF;
+    padding: 1rem;
+    border-bottom: 1px solid #98C0F0;
+}
+
+.menu {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 0.5rem;
+}
+
+.menu a,
+.menu-statystyki {
+    display: block;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    color: #09213E;
+    text-decoration:none;
+}
+
+.menu-statystyki {
+    background-color: #FFFFFF;
+    border: none;
+    font-family: inherit;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.menu a:hover,
+.menu-statystyki:hover {
+    background-color: #C1D9F6;
+}
+
+.aktywna {
+    background-color: #C1D9F6;
+    font-weight: bold;
+}
+
+.menu > li {
+    position: relative;
+}
+
+.podmenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left:0;
+    z-index: 10;
+    list-style-type:none;
+    margin:0;
+    padding: 0.5rem;
+    width: 220px;
+    background-color: #FFFFFF;
+    border: 1px solid #98C0F0;
+    border-radius:12px;
+}
+
+.menu > li:hover > .podmenu {
+    display:block;
+}
+.powitanie {
+    margin-bottom: 1.5rem;
+}
+.dzialania {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2rem;
+}
+.przycisk,
+.przycisk-jasny {
+    display: inline-block;
+    padding: 0.75rem 1.25rem;
+    border-radius: 20px;
+    border:2px solid #165198;
+    font-weight: bold;
+    text-decoration: none;
+}
+.przycisk {
+    background-color: #165198;
+    color: #FFFFFF;
+    border: 2px solid #165198;
+}
+.przycisk:hover {
+    background-color: #FFFFFF;
+    color: #165198;
+    border: 2px solid #165198;
+}
+.przycisk-jasny {
+    color: #165198;
+}
+.przycisk-jasny:hover {
+    background-color: #C1D9F6;
+
+}
+.przycisk:focus,
+.przycisk-jasny:focus {
+    outline: 3px solid #1A61B7;
+}
+.kafelki {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+.kafelek {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: #FFFFFF;
+    border: 1px solid #98C0F0;
+    border-radius: 16px;
+    padding: 1.25rem;
+}
+.kafelek h2{
+    font-size: 1rem;
+    color: #0F3667;
+}
+.wartosc {
+    margin: 0.5rem 0;
+    font-size: 1.1rem;
+}
+.wartosc span{
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+.opis {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #0F3667;
+
+}
+.kafelek-glowny {
+    background-color: #165198;
+    border-color: #165198;
+    color: #FFFFFF;
+}
+.kafelek-glowny h2,
+.kafelek-glowny .opis {
+    color: #E9F1FC;
+}
+.status {
+    display: inline-block;
+    margin: 0;
+    padding: 0.2rem 0.7rem;
+    border: 2px solid #16981C;
+    border-radius:20px;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+.status-uwaga {
+    border-color: #985E16;
+    color: #985E16;
+}
+.naglowek-strony {
+    margin-bottom: 1.5rem;
+}
+.naglowek-strony p {
+    margin: 0.25rem;
+    font-size: 0.9rem;
+    color: #0f3667;
+}
+.naglowek-strony a {
+    margin-right: 0.5rem;
+}
+.karta {
+    background-color: #FFFFFF;
+    border: 1px solid #98C0F0;
+    border-radius: 16px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+.wykres {
+    position: relative;
+    height: 300px;
+}
+.uwagi {
+    margin-bottom: 2rem;
+}
+.uwaga {
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #6FA6E8;
+    padding: 1rem;
+    margin: 0 0 1rem 0;
+}
+.uwaga p {
+    margin: 0;
+}
+.uwaga-ok {
+    box-shadow: 0 0 18px #55B85A;
+}
+.uwaga-ostrzezenie {
+    box-shadow: 0 0 18px #E89A35;
+}
+.uwaga-alarm {
+    box-shadow: 0 0 18px #DD6159;
+    color: #981D16;
+    font-weight: bold;
+}
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+.tabela caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.75rem;
+}
+.tabela th,
+.tabela td {
+    padding: 0.7rem 1rem;
+    text-align:left;
+    border-bottom:1px solid #C1D9F6;
+}
+.tabela th{
+    background-color: #165198;
+    color:#FFFFFF;
+}
+.tabela tr:nth-child(even) {
+    background-color: #E9F1FC;
+
+}
+.tabela tbody tr:hover {
+    background-color: #C1D9F6;
+}
+.wykres + .tabela-kontener {
+    margin-top: 1.5rem;
+}
+footer {
+    background-color: #FFFFFF;
+    border-top: 1px solid #98C0F0;
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1rem;
+    color: #0F3667;
+
+}
+footer p{
+    margin: 0;
+}
+
+@media(max-width: 700px){
+    .menu{
+        display:block;
+    }
+
+    .tabela-kontener {
+        overflow-x:auto;
+    }
+    .dzialania,
+.kafelki {
+    display: block;
+}
+.kafelek {
+    margin-bottom: 1rem;
+}
+
+}
+.pytanie {
+    background-color: #FFFFFF;
+    border: 1px solid #98C0F0;
+    border-radius: 12px;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+}
+
+
+.pytanie h2 {
+    margin: 0;
+}
+
+
+.pytanie-przycisk {
+    width: 100%;
+    text-align: left;
+    padding: 1rem 1.25rem;
+    background-color: #FFFFFF;
+    color: #09213E;
+    border: none;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+.pytanie-przycisk:hover {
+    background-color: #C1D9F6;
+}
+
+.odpowiedz {
+    display: none;
+    padding: 1rem 1.25rem;
+    border-top: 1px solid #C1D9F6;
+    background-color: #E9F1FC;
+}
+
+.odpowiedz p {
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+.pomoc {
+    margin-top: 2rem;
+    background-color: #FFFFFF;
+    border-radius: 12px;
+    box-shadow: 0 0 18px #DD6159;
+    padding: 1.25rem;
+}
+
+/* formularze */
+.karta form p input {
+    display: block;
+    width: 300px;
+    margin-top: 0.25rem;
+}
+.karta input,
+.karta select {
+    padding: 0.5rem;
+    border: 1px solid #98C0F0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+.karta fieldset {
+    border: none;
+    margin: 0 0 1rem 0;
+    padding: 0;
+}
+.karta legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+}
+.karta form button {
+    padding: 0.6rem 1.25rem;
+    border: 2px solid #165198;
+    border-radius: 20px;
+    background-color: #165198;
+    color: #FFFFFF;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+.karta form button:hover {
+    background-color: #FFFFFF;
+    color: #165198;
+}
+.filtr {
+    margin: 1rem 0;
+}
